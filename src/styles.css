@@ -1,0 +1,185 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/* KalyanaSetu — Premium & Elegant matrimony brand
+ * Maroon + Gold + Cream, drawn from the logo.
+ * All colors in oklch.
+ */
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary-glow: var(--primary-glow);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-gold: var(--gold);
+  --color-gold-foreground: var(--gold-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-ring-offset-background: var(--background);
+
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+
+  --shadow-elegant: 0 10px 40px -12px color-mix(in oklab, var(--primary) 25%, transparent);
+  --shadow-soft: 0 4px 20px -6px color-mix(in oklab, var(--primary) 12%, transparent);
+  --shadow-gold: 0 8px 30px -10px color-mix(in oklab, var(--gold) 35%, transparent);
+
+  --gradient-brand: linear-gradient(135deg, var(--primary) 0%, oklch(0.45 0.16 18) 100%);
+  --gradient-gold: linear-gradient(135deg, var(--gold) 0%, oklch(0.78 0.10 75) 100%);
+  --gradient-hero: linear-gradient(135deg, oklch(0.97 0.02 80) 0%, oklch(0.95 0.03 60) 100%);
+}
+
+:root {
+  --radius: 0.75rem;
+
+  /* Brand */
+  --background: oklch(0.97 0.015 80);          /* warm cream */
+  --foreground: oklch(0.22 0.04 30);           /* charcoal warm */
+  --card: oklch(0.99 0.01 80);                 /* ivory */
+  --card-foreground: oklch(0.22 0.04 30);
+  --popover: oklch(0.99 0.01 80);
+  --popover-foreground: oklch(0.22 0.04 30);
+
+  --primary: oklch(0.38 0.14 18);              /* maroon #8B1A2B */
+  --primary-foreground: oklch(0.98 0.01 80);
+  --primary-glow: oklch(0.50 0.18 20);
+
+  --gold: oklch(0.72 0.10 75);                 /* warm gold #B89968 */
+  --gold-foreground: oklch(0.22 0.04 30);
+
+  --secondary: oklch(0.94 0.02 70);
+  --secondary-foreground: oklch(0.30 0.06 25);
+
+  --muted: oklch(0.94 0.015 70);
+  --muted-foreground: oklch(0.45 0.03 40);
+
+  --accent: oklch(0.92 0.04 75);               /* light gold */
+  --accent-foreground: oklch(0.30 0.10 25);
+
+  --destructive: oklch(0.55 0.20 25);
+  --destructive-foreground: oklch(0.98 0.01 80);
+
+  --border: oklch(0.88 0.02 70);
+  --input: oklch(0.92 0.02 70);
+  --ring: oklch(0.55 0.12 22);
+
+  --sidebar: oklch(0.99 0.01 80);
+  --sidebar-foreground: oklch(0.22 0.04 30);
+  --sidebar-primary: oklch(0.38 0.14 18);
+  --sidebar-primary-foreground: oklch(0.98 0.01 80);
+  --sidebar-accent: oklch(0.94 0.02 70);
+  --sidebar-accent-foreground: oklch(0.22 0.04 30);
+  --sidebar-border: oklch(0.88 0.02 70);
+  --sidebar-ring: oklch(0.55 0.12 22);
+}
+
+.dark {
+  --background: oklch(0.16 0.03 25);
+  --foreground: oklch(0.96 0.01 80);
+  --card: oklch(0.20 0.04 25);
+  --card-foreground: oklch(0.96 0.01 80);
+  --popover: oklch(0.20 0.04 25);
+  --popover-foreground: oklch(0.96 0.01 80);
+
+  --primary: oklch(0.55 0.18 22);
+  --primary-foreground: oklch(0.98 0.01 80);
+  --primary-glow: oklch(0.65 0.20 25);
+
+  --gold: oklch(0.75 0.12 75);
+  --gold-foreground: oklch(0.18 0.04 25);
+
+  --secondary: oklch(0.26 0.04 25);
+  --secondary-foreground: oklch(0.96 0.01 80);
+  --muted: oklch(0.26 0.04 25);
+  --muted-foreground: oklch(0.70 0.02 70);
+  --accent: oklch(0.30 0.06 30);
+  --accent-foreground: oklch(0.96 0.01 80);
+  --destructive: oklch(0.60 0.20 25);
+  --destructive-foreground: oklch(0.98 0.01 80);
+  --border: oklch(1 0 0 / 12%);
+  --input: oklch(1 0 0 / 15%);
+  --ring: oklch(0.60 0.15 22);
+
+  --sidebar: oklch(0.20 0.04 25);
+  --sidebar-foreground: oklch(0.96 0.01 80);
+  --sidebar-primary: oklch(0.55 0.18 22);
+  --sidebar-primary-foreground: oklch(0.98 0.01 80);
+  --sidebar-accent: oklch(0.26 0.04 25);
+  --sidebar-accent-foreground: oklch(0.96 0.01 80);
+  --sidebar-border: oklch(1 0 0 / 10%);
+  --sidebar-ring: oklch(0.60 0.15 22);
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  html {
+    font-family: var(--font-sans);
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5 {
+    font-family: var(--font-serif);
+    letter-spacing: -0.01em;
+  }
+}
+
+@layer utilities {
+  .font-serif { font-family: var(--font-serif); }
+  .font-sans { font-family: var(--font-sans); }
+
+  .bg-gradient-brand { background-image: var(--gradient-brand); }
+  .bg-gradient-gold { background-image: var(--gradient-gold); }
+  .bg-gradient-hero { background-image: var(--gradient-hero); }
+
+  .shadow-elegant { box-shadow: var(--shadow-elegant); }
+  .shadow-soft { box-shadow: var(--shadow-soft); }
+  .shadow-gold { box-shadow: var(--shadow-gold); }
+
+  .gold-divider {
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--color-gold), transparent);
+  }
+}

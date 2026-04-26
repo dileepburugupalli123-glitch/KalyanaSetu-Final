@@ -1,0 +1,13 @@
+{
+  "name": "KalyanaSetu — Connecting Hearts & Families",
+  "short_name": "KalyanaSetu",
+  "description": "Premium matrimony platform connecting hearts and families.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF6EF",
+  "theme_color": "#8B1A2B",
+  "icons": [
+    { "src": "/logo.jpeg", "sizes": "512x512", "type": "image/jpeg", "purpose": "any" },
+    { "src": "/logo.jpeg", "sizes": "192x192", "type": "image/jpeg", "purpose": "any" }
+  ]
+}

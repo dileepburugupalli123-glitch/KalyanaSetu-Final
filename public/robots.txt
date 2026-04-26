@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /dashboard
+Disallow: /me
+Disallow: /admin
+Disallow: /onboarding
+Disallow: /auth
+Disallow: /profile/
+
+Sitemap: https://kalyanasetu.com/sitemap.xml
